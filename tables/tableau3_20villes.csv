@@ -1,0 +1,4 @@
+Configuration,Longueur test,Écart-type (graines),Gain vs PPV (%),Écart à l'optimum (%),Instances meilleures que PPV (%),Instances pires que PPV (%),Graines battant PPV,Pas médians pour battre PPV,Pire régression
+"Récompense finale, défaut",4.4199,0.0992,-0.6730,15.8478,41.8000,51.8000,3/5,98304,0.0666
+"Récompense finale, combinaison",4.5182,0.1059,-2.9124,18.4248,39.0000,59.0000,1/5,98304,0.1031
+"Récompense par étape, défaut",4.2968,0.0329,2.1304,12.6218,50.4000,31.8000,5/5,49152,0.0184

@@ -1,0 +1,7 @@
+Configuration,Longueur test,Écart-type (graines),Gain vs PPV (%),Écart à l'optimum (%),Instances meilleures que PPV (%),Instances pires que PPV (%),Graines battant PPV,Pas médians pour battre PPV,Pire régression
+"Brut, récompense finale (PPO défaut)",5.2097,0.0881,-60.7346,79.2995,0.2000,99.8000,0/5,,0.1789
+"Brut, récompense par étape",5.1579,0.0629,-59.1380,77.5185,0.6000,99.4000,0/5,,0.1784
+"État relatif, finale",3.6615,0.0357,-12.9684,26.0163,16.8000,82.6000,0/5,,0.0225
+"Action = rang, finale",3.1750,0.0093,2.0405,9.2738,38.6000,23.2000,5/5,24576.0000,0.0166
+"Rang + anticipation, finale",3.1261,0.0108,3.5489,7.5913,45.0000,13.0000,5/5,20480.0000,0.0107
+"Rang + anticipation, par étape",3.1021,0.0137,4.2912,6.7632,54.2000,14.0000,5/5,16384.0000,0.0166

@@ -1,0 +1,16 @@
+{
+  "best_repr": "plus_final",
+  "combo": {
+    "learning_rate": 0.001,
+    "clip_range": 0.1
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps": 61440,
+  "timesteps20": 122880
+}
